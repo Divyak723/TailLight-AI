@@ -4,7 +4,13 @@
 
 \## AI-Based Intelligent Car Taillight Recognition and Analysis System
 
+## Live Application
 
+The application is publicly deployed using Render.
+
+**Live Website:** [TailLight AI](https://taillight-ai.onrender.com/)
+
+No local installation is required to access the deployed application.
 
 A web-based Digital Image Processing and intelligent image
 
